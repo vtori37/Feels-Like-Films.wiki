@@ -42,7 +42,8 @@ count limits the number of returned results to 4.
 * Talk-Show
 * **-Thriller-**
 * War
-* Western  
+* Western
+
 The genres selected were based on the top popular genres from IMDB.
 
 ## API Data Output  
