@@ -54,5 +54,5 @@ If "data" is set as the return variable, the object can be called with the follo
 For the specific parameters used in the project, it uses the following:  
 "data.results[i].image"  = movie poster  
 "data.results[i].title"  = movie title  
-"data.results[i].genres"  = all listed movie genres  
+"data.results[i].genres"  = all genres attached to the movie  
 "data.results[i].plot"  = movie description/plot
