@@ -17,30 +17,30 @@ count limits the number of returned results to 4.
 
 ## Genres:  
 (list of all available genres; bold genres indicate the ones used to match the 9 weather conditions)
-* **Action**
+* **-Action-**
 * Adventure
 * Animation
 * Biography
-* **Comedy**
-* **Crime**
+* **-Comedy-**
+* **-Crime-**
 * Documentary
-* **Drama**
+* **-Drama-**
 * Family
 * Fantasy
 * Film-Noir
 * Game-Show
 * History
-* **Horror**
+* **-Horror-**
 * Music
 * Musical
-* **Mystery**
+* **-Mystery-**
 * News
 * Reality-TV
-* **Romance**
-* **Sci-Fi**
+* **-Romance-**
+* **-Sci-Fi-**
 * Sport
 * Talk-Show
-* **Thriller**
+* **-Thriller-**
 * War
 * Western  
 The genres selected were based on the top popular genres from IMDB.
