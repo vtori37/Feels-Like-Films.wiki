@@ -6,35 +6,36 @@ AdvancedSearch endpoint is utilized over other endpoints in the API from IMDB be
 [APIKEY] is where the API Key, provided with an IMDB account is attached so that requests can be completed.
 
 ## Query Parameters  
-title_type=feature: filters results from IMDB to only display feature movies (otherwise things like TV shows will appear).  
-genres=[genres]: filters results based on the desired genres. This is where the genre input is added for the project to generate the main movie listings.  
-count=4: count limits the number of returned results to 4.
+**title_type=feature**: filters results from IMDB to only display feature movies (otherwise things like TV shows will appear).  
+**genres=[genres]**: filters results based on the desired genres. This is where the genre input is added for the project to generate the main movie listings.  
+**count=4**: count limits the number of returned results to 4.
 
-## Genres: (list of all available genres; Genres marked with ** indicate the ones used to match the 9 weather conditions)
-* Action**
+## Genres:  
+(list of all available genres; bold genres indicate the ones used to match the 9 weather conditions)
+* **Action**
 * Adventure
 * Animation
 * Biography
-* Comedy**
-* Crime**
+* **Comedy**
+* **Crime**
 * Documentary
-* Drama**
+* **Drama**
 * Family
 * Fantasy
 * Film-Noir
 * Game-Show
 * History
-* Horror**
+* **Horror**
 * Music
 * Musical
-* Mystery**
+* **Mystery**
 * News
 * Reality-TV
-* Romance**
-* Sci-Fi**
+* **Romance**
+* **Sci-Fi**
 * Sport
 * Talk-Show
-* Thriller**
+* **Thriller**
 * War
 * Western  
 The genres selected were based on the top popular genres from IMDB.
