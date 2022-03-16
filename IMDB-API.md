@@ -1,3 +1,6 @@
+## IMDB API Documentation
+https://imdb-api.com/api/#Search-header
+
 ## API URL
 IMDB API used for the project is called with the following URL:  
 "https://imdb-api.com/API/AdvancedSearch/[APIKEY]?title_type=feature&genres=[genres]&count=4"
