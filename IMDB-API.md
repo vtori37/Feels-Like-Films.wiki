@@ -15,7 +15,7 @@ filters results based on the desired genres. This is where the genre input is ad
 **count=4**:  
 count limits the number of returned results to 4.
 
-## Genres:  
+## Genres
 (list of all available genres; bold genres indicate the ones used to match the 9 weather conditions)
 * **-Action-**
 * Adventure
